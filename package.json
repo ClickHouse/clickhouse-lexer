@@ -1,6 +1,6 @@
 {
   "name": "@clickhouse/lexer",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "ClickHouse's SQL lexer compiled to WebAssembly — the exact tokenizer ClickHouse itself uses, in ~9 KB, with no dependencies",
   "keywords": [
     "clickhouse",
